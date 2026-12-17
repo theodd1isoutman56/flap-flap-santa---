@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bvxapht4ggams"]
+
+[ext_resource type="Script" uid="uid://b670o0fl4rn7x" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://bpl54c5nvfp7m" path="res://pixil-frame-0.png" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://1xxjv2rkdm08" path="res://santa_claaayys.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://4b5ar2ciqxp" path="res://game_oevr.tscn" id="4_1bvp3"]
+
+[node name="Node2D" type="Node2D" unique_id=414789808]
+script = ExtResource("1_h2yge")
+
+[node name="PixilFrame0" type="Sprite2D" parent="." unique_id=610657357]
+position = Vector2(290, 472)
+scale = Vector2(0.9082016, 1.0047954)
+texture = ExtResource("1_ig7tw")
+
+[node name="SANTA CLAAAYYS" parent="." unique_id=1229223705 instance=ExtResource("2_0xm2m")]
+position = Vector2(-22, 163.00002)
+scale = Vector2(0.7206712, 0.67896)
+
+[node name="ending" parent="." unique_id=1134275604 instance=ExtResource("4_1bvp3")]
+visible = true

@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://1xxjv2rkdm08"]
+
+[ext_resource type="Script" uid="uid://diqy8bmhsrkf0" path="res://santa.gd" id="1_fahep"]
+[ext_resource type="Texture2D" uid="uid://bnq6buhxeo3uj" path="res://pixil-frame-0 (1) (1).png" id="2_krswl"]
+[ext_resource type="Texture2D" uid="uid://bi4rhej5dau1q" path="res://pixil-frame-0 (2) (1).png" id="3_3jhla"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a4r5a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_krswl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3jhla")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hu114"]
+size = Vector2(34.068184, 26.689177)
+
+[node name="SANTA CLAAAYYS" type="Node2D" unique_id=1229223705]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1897314400]
+position = Vector2(433, 438)
+scale = Vector2(2.8357246, 3.0004082)
+limit_enabled = false
+limit_top = 0
+
+[node name="santa" type="CharacterBody2D" parent="." unique_id=1848217794]
+position = Vector2(-1607, 444.00003)
+scale = Vector2(3.4322739, 3.890734)
+motion_mode = 1
+script = ExtResource("1_fahep")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="santa" unique_id=141746548]
+position = Vector2(47.77472, 5.121216)
+rotation = 0.0004128255
+scale = Vector2(0.09385286, 0.09145852)
+sprite_frames = SubResource("SpriteFrames_a4r5a")
+frame = 1
+frame_progress = 0.12407805
+offset = Vector2(-750, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="santa" unique_id=1278765494]
+position = Vector2(-25.056255, 2.31318)
+scale = Vector2(2.1760254, 1.2472513)
+shape = SubResource("RectangleShape2D_hu114")

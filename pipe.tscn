@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://detwpccgdxery"]
+
+[ext_resource type="Texture2D" uid="uid://dqxkxvbiijltw" path="res://pixil-frame-0 (4).png" id="1_78010"]
+[ext_resource type="Script" uid="uid://bddjlqx5qyrrx" path="res://pipe.gd" id="1_arayy"]
+[ext_resource type="Texture2D" uid="uid://6e8iuqdade33" path="res://pixil-frame-0 (3).png" id="2_arayy"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_krswl"]
+radius = 73.0
+height = 474.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fahep"]
+radius = 75.0
+height = 584.0
+
+[node name="pipe" type="Node2D" unique_id=1110476250]
+position = Vector2(100, 100)
+scale = Vector2(0.69036907, 0.8354613)
+script = ExtResource("1_arayy")
+
+[node name="top" type="Area2D" parent="." unique_id=1777705537]
+position = Vector2(-183.95958, -1181.3832)
+scale = Vector2(0.9846022, 2.363717)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="top" unique_id=386537760]
+position = Vector2(727, 364.9999)
+scale = Vector2(0.8163472, 0.827189)
+shape = SubResource("CapsuleShape2D_krswl")
+
+[node name="Sprite2D" type="Sprite2D" parent="top" unique_id=1700930373]
+position = Vector2(737, 445)
+texture = ExtResource("1_78010")
+
+[node name="bottom" type="Area2D" parent="." unique_id=1069108544]
+position = Vector2(357.7796, 594.881)
+scale = Vector2(1.0269126, 2.1468022)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="bottom" unique_id=46931062]
+position = Vector2(161.99994, 338.99985)
+scale = Vector2(0.8242757, 0.86785287)
+shape = SubResource("CapsuleShape2D_fahep")
+
+[node name="Sprite2D" type="Sprite2D" parent="bottom" unique_id=1557756502]
+position = Vector2(172, 394)
+texture = ExtResource("2_arayy")
